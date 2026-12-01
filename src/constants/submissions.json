@@ -358,6 +358,22 @@
     "dateSubmitted": "2026-11-24",
     "dateResponded": null,
     "result": "pending",
-    "simultaneousSubmission": false
+    "simultaneousSubmission": true
   },
+  {
+    "publication": "A Midnight Kind of Place - GENERAL",
+    "storyId": "the-sticks",
+    "dateSubmitted": "2026-11-30",
+    "dateResponded": null,
+    "result": "pending",
+    "simultaneousSubmission": true
+  },
+  {
+    "publication": "A Midnight Kind of Place - GHOST",
+    "storyId": "the-capitulation",
+    "dateSubmitted": "2026-11-30",
+    "dateResponded": null,
+    "result": "pending",
+    "simultaneousSubmission": true
+  }
 ]
