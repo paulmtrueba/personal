@@ -375,5 +375,13 @@
     "dateResponded": null,
     "result": "pending",
     "simultaneousSubmission": true
+  },
+  {
+    "publication": "A Midnight Kind of Place - GENERAL",
+    "storyId": "the-world-was-on-fire",
+    "dateSubmitted": "2026-12-02",
+    "dateResponded": null,
+    "result": "pending",
+    "simultaneousSubmission": true
   }
 ]
