@@ -383,5 +383,13 @@
     "dateResponded": null,
     "result": "pending",
     "simultaneousSubmission": true
+  },
+  {
+    "publication": "Edge & Busby - Kept",
+    "storyId": "the-world-was-on-fire",
+    "dateSubmitted": "2026-12-06",
+    "dateResponded": null,
+    "result": "pending",
+    "simultaneousSubmission": true
   }
 ]
